@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professional Web Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-slate-900/90 backdrop-blur-sm z-50 py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">Web Developer</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-indigo-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="floating mb-8">
+                <div class="w-48 h-48 mx-auto rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 p-1 overflow-hidden">
+                  <img src="WhatsApp Image 2025-08-18 at 11.04.02 AM.jpeg" alt="profile" class="rounded-full object-cover w-full h-full">
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                <span class="gradient-text">Feras Ahmed</span>
+            </h1>
+
+            <div class="typewriter text-xl md:text-2xl text-slate-300 mb-8 mx-auto max-w-2xl">
+                Full Stack Web Developer & UI/UX Enthusiast
+            </div>
+
+           <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://github.com/Fras-Ahmed110" target="_blank" 
+                   class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 text-center">
+                    View My Work
+                </a>
+                <a href="profile.pdf" download 
+                   class="border border-indigo-600 text-indigo-400 hover:bg-indigo-600 hover:text-white px-8 py-3 rounded-lg font-semibold transition-all text-center">
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-16 gradient-text">About Me</h2>
+            <p class="text-slate-300 leading-relaxed max-w-3xl mx-auto">
+                My name is "Feras Ahmed", also known as Feroo. <br><br>
+                I am 20 years old. <br><br>
+                I am a student at Zagazig National University. <br><br>
+                With over 5 years of experience in web development, I've had the privilege of working 
+                with startups and established companies to bring their digital visions to life. 
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Technical Skills</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skill 1 -->
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <div class="flex justify-between mb-2">
+                        <span>React.js</span><span>80%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="skill-bar bg-indigo-600 h-2 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <div class="flex justify-between mb-2">
+                        <span>HTML & CSS</span><span>85%</span>
+                    </div>
+                    <div class="flex justify-center">
+                        <div class="w-3/4 bg-slate-700 rounded-full h-2">
+                            <div class="skill-bar bg-indigo-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <div class="flex justify-between mb-2">
+                        <span>UI/UX Design</span><span>90%</span>
+                    </div>
+                    <div class="flex justify-center">
+                        <div class="w-3/4 bg-slate-700 rounded-full h-2">
+                            <div class="skill-bar bg-indigo-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Featured Projects</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="card-hover bg-slate-800 rounded-xl overflow-hidden fade-in">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/903a0859-3690-445a-aa40-0e6de99f0be5.png" alt="E-commerce dashboard interface" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-indigo-400">E-Commerce Platform</h3>
+                        <p class="text-slate-300 mb-4">Full-stack e-commerce solution with React, Node.js, and MongoDB</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="card-hover bg-slate-800 rounded-xl overflow-hidden fade-in">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e101b3a3-79b6-4ba7-8ac0-a57342ee492b.png" alt="Task management application" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-purple-400">TaskFlow App</h3>
+                        <p class="text-slate-300 mb-4">Collaborative project management tool with real-time updates</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="card-hover bg-slate-800 rounded-xl overflow-hidden fade-in">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/97e9e218-24de-4dd7-b810-a0510be58464.png" alt="Weather application interface" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-teal-400">WeatherPro</h3>
+                        <p class="text-slate-300 mb-4">Real-time weather application with beautiful UI and animations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-16 gradient-text">Let's Work Together</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <i class="fas fa-envelope text-3xl text-indigo-400 mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Email</h3>
+                    <p class="text-slate-400">ahmedferas988@email.com</p>
+                </div>
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <i class="fas fa-phone text-3xl text-purple-400 mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Phone</h3>
+                    <p class="text-slate-400">+20 1143574776</p>
+                </div>
+                <div class="card-hover bg-slate-800 p-6 rounded-xl fade-in">
+                    <i class="fas fa-map-marker-alt text-3xl text-teal-400 mb-4"></i>
+                    <h3 class="text-lg font-semibold mb-2">Location</h3>
+                    <p class="text-slate-400">Zagazig, Sharqia, Egypt</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-8 fade-in">
+                <h3 class="text-2xl font-semibold mb-6">Send me a message</h3>
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:border-indigo-400">
+                        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:border-indigo-400">
+                    </div>
+                    <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg focus:outline-none focus:border-indigo-400"></textarea>
+                    <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-6">
+        <div class="max-w-6xl mx-auto text-center text-slate-400">
+            © 2025 Feras Ahmed. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(element => observer.observe(element));
+            
+            const skillBars = document.querySelectorAll('.skill-bar');
+            const skillObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const width = entry.target.style.width;
+                        entry.target.style.width = '0';
+                        setTimeout(() => {
+                            entry.target.style.width = width;
+                        }, 100);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            skillBars.forEach(bar => skillObserver.observe(bar));
+        });
+    </script>
+</body>
+</html>
